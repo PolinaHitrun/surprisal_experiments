@@ -1,0 +1,16 @@
+source,config,n_degen,reasons,mean_mean_s,mean_uid
+llama,t1.0_p1.0_k0,25,bigram_repeat<0.005;mean_s>20;sent_len>50;uid_local>2000,20.1,525.55
+llama,t1.5_p0.9_k0,181,bigram_repeat<0.005;mean_s>20;sent_len>50,22.62,387.92
+llama,t1.5_p1.0_k0,182,bigram_repeat<0.005;mean_s>20;sent_len>50;uid_local>2000,26.89,706.19
+llama,t1.5_p1.0_k50,21,bigram_repeat<0.005;mean_s>20;sent_len>50;uid_local>2000,23.06,2920.98
+qwen,t0.5_p0.9_k50,1,bigram_repeat<0.005;mean_s>20;uid_local>2000,29.78,8327.14
+qwen,t0.5_p1.0_k50,2,bigram_repeat<0.005;mean_s>20;uid_local>2000,26.93,4173.52
+qwen,t1.0_p0.9_k0,4,bigram_repeat<0.005;mean_s>20;uid_local>2000,37.27,40116.14
+qwen,t1.0_p0.9_k50,2,bigram_repeat<0.005;uid_local>2000,17.72,3424.37
+qwen,t1.0_p1.0_k0,13,bigram_repeat<0.005;mean_s>20;uid_local>2000,33.71,14806.27
+qwen,t1.0_p1.0_k50,4,bigram_repeat<0.005;mean_s>20;uid_local>2000,23.33,4664.38
+qwen,t1.5_p0.9_k0,142,bigram_repeat<0.005;mean_s>20;sent_len>50;uid_local>2000,86.97,40778.17
+qwen,t1.5_p0.9_k50,6,bigram_repeat<0.005;mean_s>20;sent_len>50;uid_local>2000,27.86,5154.13
+qwen,t1.5_p1.0_k0,163,bigram_repeat<0.005;mean_s>20;sent_len>50;uid_local>2000,76.53,15718.33
+qwen,t1.5_p1.0_k50,33,bigram_repeat<0.005;mean_s>20;uid_local>2000,42.4,23684.63
+qwen,typical_0.9,3,bigram_repeat<0.005;mean_s>20;uid_local>2000,37.49,11163.95
