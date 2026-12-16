@@ -17,11 +17,14 @@
 
 ## Модели
 
-| Модель | Идентификатор или версия | Режим |
-|---|---|---|
-| YandexGPT 5 Lite 8B Instruct | `yandex/YandexGPT-5-Lite-8B-instruct` | 4-битное квантование |
-| Llama 3.1 8B | .. | .. |
-| Qwen | .. | .. |
+| Модель | Режим |
+|---|---|
+| YandexGPT 5 Lite 8B Instruct | 4-битное квантование |
+| Meta-Llama-3.1-8B-Instruct|  4-битное квантование NF4 |
+| Qwen2.5-7B-Instructen | 4-битное квантование NF4 |
+
+**Модель-оценщик surprisal (независимая):**
+- ruGPT-3 large (Zmitrovich et al., 2024), 4-битное квантование.
 
 ## Генерация аннотаций
 
